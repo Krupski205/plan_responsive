@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Plan lekcji Optivum">
+  <title>Plan lekcji</title>
+  <style>
+    html,body { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+    .wrap { display: flex; height: 100%; }
+    #menu { width: 160px; border-right: 1px solid #ccc; }
+    #menu iframe, #content iframe { width: 100%; height: 100%; border: none; display: block; }
+    #content { flex: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div id="menu">
+      <!-- lewy panel: lista klas/nauczycieli -->
+      <iframe src="lista.html" name="list"></iframe>
+    </div>
+    <div id="content">
+      <!-- prawy panel: startowo dowolny plan -->
+      <iframe src="plany/o1.html" name="plan"></iframe>
+    </div>
+  </div>
+</body>
+</html>
